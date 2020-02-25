@@ -3,11 +3,15 @@
 * `JavaScript`
 * `TypeScript`
 * `C++`
+* `Shell script` (unix based)
 
 ### Frameworks
 
-* `Node.js`
-* `React `
+* `Node.js` (backend)
+* `React ` (frontend)
+
+### Framework APIs
+
 * `GraphQL`
 * `REST`
 
