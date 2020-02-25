@@ -8,12 +8,18 @@
 ### Frameworks
 
 * `Node.js` (backend)
-* `React ` (frontend)
+* `express` (backend)
+* `React with hooks with functional programming` (frontend)
 
 ### Framework APIs
 
 * `GraphQL`
 * `REST`
+
+### Server
+
+* `NGINX`
+* `Websockets`
 
 ### Databases
 
