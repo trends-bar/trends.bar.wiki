@@ -9,7 +9,7 @@
 
 * `Node.js` (backend)
 * `express` (backend)
-* `React with hooks with functional programming` (frontend)
+* `React` _with hooks, functional programming_ (frontend)
 
 ### Framework APIs
 
